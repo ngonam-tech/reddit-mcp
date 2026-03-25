@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "reddit-kb": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/namngo/reddit-mcp/server.mjs"]
+    }
+  }
+}
